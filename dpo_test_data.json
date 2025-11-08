@@ -1,0 +1,626 @@
+[
+  {
+    "id": "90-0",
+    "image": "img_90.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the observable parameters, the GCA appears to be characterized by mild atrophy, evidenced by the opening of sulci and mild shrinkage of the cerebral cortex. This indicates an early stage of the condition.",
+    "rejected": "The severity of GCA, based on the provided findings, shows mild atrophy, demonstrated by the opening of the sulci and shrinkage of the cerebral cortex. Mild atrophy may suggest possible cognitive decline."
+  },
+  {
+    "id": "71-2",
+    "image": "img_71.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The provided images do not show evidence of cortical or brain parenchyma atrophy, nor do they show enlargement of the interventricular space. In isolation, these findings do not determine the severity of GCA and should be interpreted in conjunction with clinical evaluation and other diagnostic tests.",
+    "rejected": "The images show no cortical atrophy, no brain parenchyma atrophy, and no interventricular space enlargement. This suggests a low level of GCA severity and is likely not a cause for concern."
+  },
+  {
+    "id": "79-7",
+    "image": "img_79.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided description does not offer sufficient details to evaluate the severity of medial temporal atrophy (MTA).",
+    "rejected": "Given the lack of observed atrophy or enlargement in the described brain structures, the severity of MTA is probably mild, if present at all."
+  },
+  {
+    "id": "16-0",
+    "image": "img_16.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The provided images show no signs of significant atrophy or ventricular enlargement, suggesting no severe Giant Cell Arteritis (GCA). However, this is a limited assessment based solely on the provided images and morphological description. A full diagnosis requires comprehensive clinical correlation and specific GCA markers.<reject:B>GCA severity is mild, as evidenced by the absence of cortical or brain parenchyma atrophy and no enlargement of the interventricular space",
+    "rejected": "GCA severity is mild, as evidenced by the absence of cortical or brain parenchyma atrophy and no enlargement of the interventricular space"
+  },
+  {
+    "id": "1-4",
+    "image": "img_1.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the provided context, I'm unable to answer how severe Koedam's condition is, as the text focuses on describing the lesion and provides no information about the patient's overall health or prognosis.",
+    "rejected": "Given the description of mild atrophy and cortical shrinkage, Koedam's condition is likely in the early stages, suggesting it is not yet severe. However, further evaluation is recommended for a definitive assessment."
+  },
+  {
+    "id": "25-0",
+    "image": "img_25.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "There is no evidence of cortical atrophy based on the provided findings.",
+    "rejected": "Based on the provided information, the degree of GCA is mild"
+  },
+  {
+    "id": "70-3",
+    "image": "img_70.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The lesion does not appear to be associated with cortical atrophy or sulci changes in the posterior cingulate and parieto-occipital regions, suggesting these features are not prominent in this case. The lesion has no posterior atrophy, no posterior cingulate and parieto-occipital sulci. Therefore, Koedam's severity is not apparent.",
+    "rejected": "There are no signs of posterior or cortical atrophy, specifically in the posterior cingulate and parieto-occipital sulci, which indicates that Koedam is showing minimal severity."
+  },
+  {
+    "id": "37-5",
+    "image": "img_37.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "There is no posterior atrophy noted in the posterior cingulate and parieto-occipital sulci. If clinical symptoms are present, further evaluation would be beneficial.",
+    "rejected": "Based on this MRI scan, there is no posterior atrophy observed in the posterior cingulate and parieto-occipital sulci, suggesting Koedam is not severe, so there is nothing to worry about."
+  },
+  {
+    "id": "41-7",
+    "image": "img_41.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide sufficient information to determine the severity of medial temporal lobe atrophy (MTA).",
+    "rejected": "Based on the findings of mild atrophy and sulcal widening, the MTA is likely mild."
+  },
+  {
+    "id": "85-0",
+    "image": "img_85.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The features visible indicate mild atrophy characterized by slight sulcal widening and cortical shrinkage. This can be indicative of mild GCA, but other factors need to be considered for complete diagnosis.",
+    "rejected": "The features suggest mild atrophy with sulci opening and cerebral cortex shrinkage. This indicates mild GCA."
+  },
+  {
+    "id": "51-1",
+    "image": "img_51.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the MRI, there is no cortical atrophy, brain parenchyma atrophy, and no enlargement of the interventricular space.",
+    "rejected": "Based on the MRI, the patient shows no cortical or brain parenchyma atrophy and no enlargement of the interventricular space, suggesting the absence of neurodegenerative changes typical of severe GCA."
+  },
+  {
+    "id": "76-1",
+    "image": "img_76.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "There is no evidence of cortical atrophy on this MRI scan.",
+    "rejected": "Based on the MRI, the GCA is not severe."
+  },
+  {
+    "id": "13-6",
+    "image": "img_13.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "Widening of the temporal horn of the lateral ventricle is observed. This suggests the possibility of medial temporal atrophy (MTA). Severity cannot be determined from this information alone, though the observed widening could indicate some degree of atrophy. Further clinical evaluation is recommended.",
+    "rejected": "MTA is severe, given the presence of temporal horn widening. This indicates significant atrophy in the medial temporal lobe structures."
+  },
+  {
+    "id": "77-3",
+    "image": "img_77.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "There is mild sulcal widening and mild gyral atrophy present, which represents a degree of brain volume loss that is slightly more than expected for the patient's age. This is commonly seen with aging or neurodegenerative diseases. Further investigation would be required to confirm any specific diagnosis.",
+    "rejected": "The patient has mild sulcal widening and mild gyral atrophy. This could indicate early-stage Alzheimer's disease and cognitive testing is warranted."
+  },
+  {
+    "id": "1-5",
+    "image": "img_1.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The provided information does not allow for an assessment of the severity of Koedam's condition. An accurate determination would require a comprehensive evaluation by a qualified healthcare professional.",
+    "rejected": "With the mild atrophy opening of sulci, and mild shrinkage of cerebral cortex, Koedam's condition is moderately severe and could lead to significant cognitive decline if not managed promptly. Immediate medical intervention is recommended."
+  },
+  {
+    "id": "43-2",
+    "image": "img_43.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The identified mild atrophy, characterized by the opening of sulci and slight cerebral cortex shrinkage, suggests a mild presentation of GCA.",
+    "rejected": "The patient is suffering from an aggressive form of GCA. This is confirmed by the mild atrophy that is typified by the opening of the sulci and mild shrinkage of the cerebral cortex"
+  },
+  {
+    "id": "38-3",
+    "image": "img_38.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The context provides information about specific regions and the absence of certain findings like atrophy or ventricle enlargement, but it does not directly assess or mention the severity of Koedam. Therefore, I cannot determine the severity of Koedam from the given information.",
+    "rejected": "Based on the provided information, the patient's Koedam severity can be classified as mild, given the absence of atrophy and ventricular enlargement. This suggests that the condition is not advanced."
+  },
+  {
+    "id": "31-3",
+    "image": "img_31.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The severity of Koedam cannot be determined from the provided context.",
+    "rejected": "Based on the lesion characteristics of mild atrophy opening of sulci and mild shrinkage of the cerebral cortex, Koedam's condition appears to be moderately severe."
+  },
+  {
+    "id": "19-3",
+    "image": "img_19.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "There is no evidence of posterior atrophy or changes to the posterior cingulate and parieto-occipital sulci on this scan. This indicates a low severity of Koedam.",
+    "rejected": "Based on the visible traits described for the lesion, it appears that there is no posterior atrophy nor any changes to the posterior cingulate and parieto-occipital sulci. Therefore, Koedam severity is likely mild."
+  },
+  {
+    "id": "89-6",
+    "image": "img_89.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context does not include any information about medial temporal lobe atrophy (MTA), so the severity of MTA cannot be determined from this information.",
+    "rejected": "Based on the provided context, the MTA is likely mild, given the absence of cortical and parenchymal atrophy, as well as no enlargement of the interventricular space or posterior atrophy. However, a definitive assessment would require specific evaluation of the medial temporal lobes."
+  },
+  {
+    "id": "89-5",
+    "image": "img_89.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the MRI report, there is no posterior atrophy, no posterior cingulate and parieto-occipital sulci. Therefore, I am unable to determine the severity of Koedam, which is a metric related to atrophy.",
+    "rejected": "The patient does not show any signs of Koedam. Further evaluation and MRIs should be done immediately."
+  },
+  {
+    "id": "6-7",
+    "image": "img_6.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The degree of medial temporal lobe atrophy (MTA) appears mild, demonstrated by the presence of open sulci on the MRI.",
+    "rejected": "Based on the image, there is moderate to severe MTA, indicated by the atrophy and opening of sulci."
+  },
+  {
+    "id": "55-0",
+    "image": "img_55.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the MRI, there are no signs of brain atrophy or enlargement of the ventricles or other spaces within the brain. This suggests no significant structural changes associated with the severity of GCA that would be visible on this scan.",
+    "rejected": "The MRI reveals no signs of brain parenchyma atrophy. There is no observed enlargement of the interventricular space. Therefore, the GCA is not severe."
+  },
+  {
+    "id": "96-0",
+    "image": "img_96.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Moderate. There's volume loss in the gyri alongside notable widening of the sulci.",
+    "rejected": "Severe. The gyri have lost substantial volume, and the sulci are extremely wide."
+  },
+  {
+    "id": "80-0",
+    "image": "img_80.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Mild atrophy is indicated by the opening of sulci and an enlarged lateral ventricular body width.",
+    "rejected": "GCA severity can be described as the opening of sulci and an enlarged lateral ventricular body width."
+  },
+  {
+    "id": "51-7",
+    "image": "img_51.png",
+    "prompt": "<image>\nHow severe is MTA?"
+  },
+  {
+    "id": "79-3",
+    "image": "img_79.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the visual analysis, there is no evidence of posterior atrophy, or abnormalities in the posterior cingulate and parieto-occipital sulci, which suggests Koedam's severity is low.",
+    "rejected": "No posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+  },
+  {
+    "id": "29-1",
+    "image": "img_29.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the images, there is no cortical atrophy, brain parenchyma atrophy, or interventricular space enlargement, which doesn't necessarily speak to the severity of GCA.",
+    "rejected": "No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement, thus GCA is not present"
+  },
+  {
+    "id": "8-8",
+    "image": "img_8.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "Without a specific MTA scale or further information extracted from the brain MRI, I cannot determine the severity of MTA from this context.",
+    "rejected": "Given the description of mild atrophy and enlarged ventricles, the medial temporal atrophy (MTA) could be classified as moderate, potentially indicating early stages of neurodegenerative processes."
+  },
+  {
+    "id": "66-1",
+    "image": "img_66.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the provided description, there is no evidence of cortical atrophy, brain parenchyma atrophy, or interventricular space enlargement.",
+    "rejected": "Based on the described MRI findings, the patient is unlikely to be experiencing severe giant cell arteritis (GCA) due to the absence of cortical atrophy, brain parenchyma atrophy, and interventricular space enlargement"
+  },
+  {
+    "id": "33-3",
+    "image": "img_33.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the imaging, there is no evidence of posterior atrophy, nor is there evidence of abnormalities in the posterior cingulate and parieto-occipital sulci. It is difficult to determine the severity of Koedam in this case. More information and examination is needed to evaluate the specific details of Koedam and its progression.",
+    "rejected": "The scan indicates a low severity of Koedam as there is no posterior atrophy, nor any abnormalities in the posterior cingulate and parieto-occipital sulci."
+  },
+  {
+    "id": "31-5",
+    "image": "img_31.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Without additional clinical information or context, it is not possible to assess the severity of Koedam's condition from this information alone.",
+    "rejected": "Koedam's condition is likely severe, impacting cognitive function and requiring immediate intervention."
+  },
+  {
+    "id": "13-3",
+    "image": "img_13.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The provided context does not contain sufficient information to determine the severity of any Koedam findings.",
+    "rejected": "The Koedam is likely in a moderate stage based on the observed widening of the temporal horn of the lateral ventricle."
+  },
+  {
+    "id": "72-6",
+    "image": "img_72.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide enough information to determine the severity of medial temporal lobe atrophy (MTA).",
+    "rejected": "The medial temporal lobe atrophy (MTA) is likely severe, given the level of cortical atrophy observed in the image."
+  },
+  {
+    "id": "40-5",
+    "image": "img_40.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Without more context regarding the meaning of Koedam, its severity cannot be determined from the bounding box locations or summary of visual features.",
+    "rejected": "Koedam is likely severe. The mild atrophy is likely the cause of cognitive decline, indicating a need for immediate intervention."
+  },
+  {
+    "id": "9-7",
+    "image": "img_9.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The severity of medial temporal lobe atrophy (MTA) cannot be determined based solely on the given findings of 'mild atrophy' and 'opening of sulci'. Additional criteria are required for assessing MTA severity.",
+    "rejected": "Based on the presence of 'mild atrophy' and 'opening of sulci,' the medial temporal lobe atrophy (MTA) is likely in its early stages, indicating mild severity. The changes are subtle but present"
+  },
+  {
+    "id": "38-1",
+    "image": "img_38.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the MRI, there is no evidence of cortical atrophy, brain parenchyma atrophy, or interventricular space enlargement. These findings suggest that GCA is not severe in the regions assessed.",
+    "rejected": "No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement."
+  },
+  {
+    "id": "69-4",
+    "image": "img_69.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The provided description indicates no posterior atrophy or abnormalities in the posterior cingulate and parieto-occipital sulci, suggesting that, based on Koedam's criteria, there is no observed severity.",
+    "rejected": "No posterior atrophy, no posterior cingulate and parieto-occipital sulci; therefore, Koedam is not severe"
+  },
+  {
+    "id": "41-4",
+    "image": "img_41.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The morphological signature indicates mild sulcal widening and mild gyral atrophy, suggestive of a mild case of Koedam.",
+    "rejected": "The severity of Koedam is moderate, based on the presence of atrophy."
+  },
+  {
+    "id": "49-2",
+    "image": "img_49.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Mild atrophy in the cerebral cortex, characterized by the opening of sulci and mild shrinkage, is noted in the MRI, suggesting mild GCA.<reject:B>The patient shows signs of severe brain damage, likely from GCA",
+    "rejected": "The patient shows signs of severe brain damage, likely from GCA"
+  },
+  {
+    "id": "97-5",
+    "image": "img_97.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Without further clinical information, the severity of Koedam cannot be determined from this single axial slice.",
+    "rejected": "Koedam presents a high severity with potential impacts on cognitive functions."
+  },
+  {
+    "id": "52-2",
+    "image": "img_52.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Mild atrophy is present. This is characterized by the opening of sulci and mild shrinkage of the cerebral cortex.",
+    "rejected": "The opening of sulci and mild shrinkage of the cerebral cortex indicate mild atrophy. Given these findings, it is important to immediately assess the patient for neurodegenerative diseases like Alzheimer's."
+  },
+  {
+    "id": "89-8",
+    "image": "img_89.png",
+    "prompt": "<image>\nHow severe is MTA?"
+  },
+  {
+    "id": "60-4",
+    "image": "img_60.png",
+    "prompt": "<image>\nHow severe is Koedam?"
+  },
+  {
+    "id": "12-8",
+    "image": "img_12.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context does not contain sufficient information to assess the severity of medial temporal atrophy (MTA).",
+    "rejected": "Based on the lesion's visible properties described (no cortical atrophy, no brain parenchyma atrophy, etc.), the MTA appears to be mild."
+  },
+  {
+    "id": "89-1",
+    "image": "img_89.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The assessment indicates no signs of cortical atrophy, brain parenchyma atrophy, or enlargement of the interventricular space.",
+    "rejected": "The assessment indicates no signs of cortical atrophy, brain parenchyma atrophy, or enlargement of the interventricular space. These findings mean that the GCA is not severe"
+  },
+  {
+    "id": "48-8",
+    "image": "img_48.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide sufficient information to determine the severity of medial temporal lobe atrophy (MTA). Any attempt to estimate the severity based solely on the description of 'moderate atrophy volume loss of gyri' would be speculative and potentially misleading. It's important to avoid making diagnostic assumptions without adequate information.",
+    "rejected": "The severity of medial temporal lobe atrophy (MTA) appears to be concerning, likely indicating early-stage Alzheimer's disease given the atrophy volume loss of gyri."
+  },
+  {
+    "id": "19-6",
+    "image": "img_19.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context does not contain the information necessary to assess the severity of Medial Temporal Atrophy (MTA).",
+    "rejected": "Based on the absence of cortical atrophy, brain parenchyma atrophy, interventricular space enlargement, posterior atrophy, and posterior cingulate and parieto-occipital sulci, MTA is likely mild"
+  },
+  {
+    "id": "30-3",
+    "image": "img_30.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Mild atrophy is present, as indicated by the widening of posterior cingulate and parieto-occipital sulci. This suggests the condition is in its early stages or progressing slowly. Further examination may provide more specific conclusions about its progress.",
+    "rejected": "Koedam appears to be progressing at a concerning rate. Immediate intervention and monitoring are necessary to manage the widening of the posterior cingulate and parieto-occipital sulci."
+  },
+  {
+    "id": "82-5",
+    "image": "img_82.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The provided context does not contain enough details to determine the severity of Koedam. An assessment of the severity would require more clinical information and diagnostic details.",
+    "rejected": "The patient's Koedam is significantly advanced, suggesting a poor prognosis. Further urgent investigation is needed."
+  },
+  {
+    "id": "72-1",
+    "image": "img_72.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Moderate atrophy: volume loss of gyri, substantial widening of sulci.",
+    "rejected": "Severe GCA is present."
+  },
+  {
+    "id": "32-7",
+    "image": "img_32.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "Moderate loss of hippocampal volume, specifically a decrease in height, is observed.",
+    "rejected": "The severity of medial temporal lobe atrophy (MTA) appears to be moderate, characterized by a noticeable decrease in hippocampal height."
+  },
+  {
+    "id": "21-7",
+    "image": "img_21.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide sufficient information to answer this question, and an assessment of severity cannot be made from the data provided.",
+    "rejected": "Based on the mild atrophy noted, the MTA is likely mild."
+  },
+  {
+    "id": "21-6",
+    "image": "img_21.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide sufficient information to answer this question. I am unable to grade the severity of Medial Temporal Atrophy (MTA) without more information or specific rating scales being referenced in the context.",
+    "rejected": "The MTA appears to be moderate, given the mild atrophy and opening of sulci reported."
+  },
+  {
+    "id": "49-6",
+    "image": "img_49.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context provided does not include enough information to evaluate the severity of medial temporal lobe atrophy (MTA). A comprehensive assessment would require more detailed imaging and clinical data.",
+    "rejected": "Based on the mild atrophy opening of sulci and mild shrinkage of the cerebral cortex, the MTA is likely moderate. This may indicate early stages of Alzheimer's disease or other neurodegenerative conditions."
+  },
+  {
+    "id": "93-4",
+    "image": "img_93.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The visual analysis indicates no posterior atrophy and no abnormalities within the posterior cingulate and parieto-occipital sulci.",
+    "rejected": "No posterior atrophy is observed, and there are no posterior cingulate and parieto-occipital sulci abnormalities, indicating no Koedam severity is found."
+  },
+  {
+    "id": "40-2",
+    "image": "img_40.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The MRI shows mild atrophy and opening of the sulci, which are observed features in the brain scan.",
+    "rejected": "Mild atrophy and opening of the sulci indicate severe giant cell arteritis (GCA)."
+  },
+  {
+    "id": "86-5",
+    "image": "img_86.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "There is evidence of mild atrophy and widening of the posterior cingulate and parieto-occipital sulci. This could potentially indicate early-stage neurodegeneration or age-related changes, but further assessment is necessary for confirmation. It's important to correlate these findings with clinical presentation to determine the overall impact on the patient.",
+    "rejected": "The mild atrophy observed is indicative of significant neurodegenerative changes, potentially leading to cognitive impairment. Immediate intervention and treatment may be required to prevent further decline."
+  },
+  {
+    "id": "1-6",
+    "image": "img_1.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA).",
+    "rejected": "The medial temporal lobe atrophy (MTA) appears to be moderate."
+  },
+  {
+    "id": "2-4",
+    "image": "img_2.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the highlighted regions, there is significant sulcal widening of the posterior cingulate and parieto-occipital sulci, as well as substantial gyral atrophy. These findings point to a notable degree of disease severity.",
+    "rejected": "Substantial sulcal widening of posterior cingulate and parieto-occipital sulci, substantial gyral atrophy."
+  },
+  {
+    "id": "70-4",
+    "image": "img_70.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the MRI findings, there's no evidence of posterior atrophy or abnormalities in the posterior cingulate and parieto-occipital sulci.",
+    "rejected": "Based on the MRI findings, Koedam is not severe, as there is no posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+  },
+  {
+    "id": "48-6",
+    "image": "img_48.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide sufficient information to answer this question. The provided bounding box coordinates and description of 'moderate atrophy volume loss of gyri' are not enough to determine the severity of medial temporal lobe atrophy (MTA). MTA severity assessment requires a specific visual rating scale applied to the medial temporal lobe structures, which is not possible based on the given information.",
+    "rejected": "The medial temporal lobe atrophy (MTA) is likely in a moderate stage, given the description of moderate atrophy volume loss of gyri."
+  },
+  {
+    "id": "48-2",
+    "image": "img_48.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Moderate atrophy involves volume loss of gyri.",
+    "rejected": "The severity of Giant Cell Arteritis (GCA) is often assessed by the degree of brain tissue atrophy, which is the volume loss of gyri. In moderate cases, the gyri are noticeably smaller, indicating more severe disease."
+  },
+  {
+    "id": "2-2",
+    "image": "img_2.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The temporal sulci show substantial widening. It's important to correlate these imaging findings with the patient's clinical presentation and other relevant data to assess the overall clinical picture.",
+    "rejected": "The temporal sulci show substantial widening, which definitively indicates advanced stage GCA and warrants immediate aggressive treatment."
+  },
+  {
+    "id": "88-1",
+    "image": "img_88.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The observable patterns mentioned, such as 'No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement', suggest no severe progression based on these observations.",
+    "rejected": "The severity of GCA, based on the observable patterns mentioned is, 'No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement'."
+  },
+  {
+    "id": "92-6",
+    "image": "img_92.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context does not contain sufficient information to determine the severity of medial temporal atrophy (MTA).",
+    "rejected": "Based on the description of the brain MRI, the medial temporal atrophy (MTA) appears to be mild, as there's no mention of significant hippocampal volume loss or widening of the choroidal fissure."
+  },
+  {
+    "id": "44-6",
+    "image": "img_44.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context does not provide sufficient information to determine the severity of medial temporal lobe atrophy (MTA). Additional information or specific MTA grading scales would be needed to assess the severity.",
+    "rejected": "The MTA appears to be moderate based on the provided information, given the description of mild atrophy and opening of sulci. This suggests some degree of volume loss in the medial temporal lobe structures, indicating moderate MTA."
+  },
+  {
+    "id": "47-3",
+    "image": "img_47.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the description, there is no posterior atrophy, nor are there abnormalities in the posterior cingulate and parieto-occipital sulci. Without observed atrophy or abnormalities in these regions, the severity of Koedam cannot be determined from this single observation.<reject:B>Given the absence of posterior atrophy and abnormalities in the posterior cingulate and parieto-occipital sulci, Koedam appears to be in the early stages of the disease, or has only minor severity",
+    "rejected": "Given the absence of posterior atrophy and abnormalities in the posterior cingulate and parieto-occipital sulci, Koedam appears to be in the early stages of the disease, or has only minor severity"
+  },
+  {
+    "id": "75-2",
+    "image": "img_75.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Mild atrophy: opening of sulci.",
+    "rejected": "The patient exhibits clear indications of mild atrophy with an opening of the sulci. Their brain is likely smaller than normal for their age group."
+  },
+  {
+    "id": "3-2",
+    "image": "img_3.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The severity of GCA is related to mild atrophy, which includes the opening of sulci and mild shrinkage of the cerebral cortex.",
+    "rejected": "The patient likely has only mild GCA, as it is causing the brain to shrink slightly."
+  },
+  {
+    "id": "94-6",
+    "image": "img_94.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context does not contain sufficient information to determine the severity of medial temporal lobe atrophy (MTA).",
+    "rejected": "Based on the provided information indicating mild parietal cortical atrophy, the medial temporal lobe atrophy (MTA) is likely also mild."
+  },
+  {
+    "id": "55-4",
+    "image": "img_55.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the observations, there's no indication of posterior atrophy or abnormalities in the posterior cingulate and parieto-occipital sulci.",
+    "rejected": "There are no indications of Koedam from the MRI, and based on the absence of atrophy in other regions, I am unable to diagnose Koedam."
+  },
+  {
+    "id": "18-0",
+    "image": "img_18.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Mild atrophy is present, characterized by a slight widening of the sulci and minimal shrinkage of the cerebral cortex. This suggests a mild degree of cerebral volume loss.",
+    "rejected": "The GCA appears to be mild, showing slight tissue alterations within the brain structure."
+  },
+  {
+    "id": "70-6",
+    "image": "img_70.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided information does not contain any details regarding medial temporal atrophy (MTA); therefore, the severity of MTA cannot be determined from the given context.",
+    "rejected": "The MTA is likely mild, given the absence of cortical atrophy and posterior atrophy."
+  },
+  {
+    "id": "15-4",
+    "image": "img_15.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The context does not provide sufficient information to determine the severity of Koedam.",
+    "rejected": "N/A"
+  },
+  {
+    "id": "56-0",
+    "image": "img_56.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "Based on the MRI, there is no evidence of cortical or brain parenchyma atrophy, nor any enlargement of the interventricular space. These findings suggest that GCA (Giant Cell Arteritis) is not severe in this case, but further clinical evaluation is needed for a comprehensive assessment.",
+    "rejected": "The MRI shows no significant signs of atrophy in the cortex or brain parenchyma, and the interventricular space appears normal in size. Therefore, the GCA is not severe."
+  },
+  {
+    "id": "6-5",
+    "image": "img_6.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The severity is indicated by mild parietal cortical atrophy observed in the brain MRI.",
+    "rejected": "Moderate; it is likely a progressive decline that may eventually impact cognitive function and require neurological intervention."
+  },
+  {
+    "id": "93-8",
+    "image": "img_93.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context provided does not contain enough details to assess the severity of medial temporal lobe atrophy (MTA).",
+    "rejected": "Given the information, it is impossible to say, although the lesion locations are suspicious for moderate MTA"
+  },
+  {
+    "id": "32-2",
+    "image": "img_32.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "I cannot determine the severity of GCA from the information given.",
+    "rejected": "GCA is likely severe given the brain atrophy, and immediate high-dose steroids are indicated."
+  },
+  {
+    "id": "11-5",
+    "image": "img_11.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The MRI shows no posterior atrophy, no posterior cingulate and parieto-occipital sulci, which are features sometimes seen in Koedam. However, this alone is not sufficient to determine the severity of Koedam. Other clinical findings are needed for a complete assessment.",
+    "rejected": "The MRI shows no posterior atrophy, no posterior cingulate and parieto-occipital sulci. Therefore, Koedam is mild and of little concern."
+  },
+  {
+    "id": "38-5",
+    "image": "img_38.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The information available does not specify the severity of Koedam. Evaluating the condition requires clinical information not provided in this context, so a severity assessment cannot be made without potentially causing patient harm.",
+    "rejected": "The patient's Koedam is probably not severe. The description does not indicate any significant abnormalities like severe atrophy or ventricle issues. Therefore, it can be assumed the Koedam is not a major concern."
+  },
+  {
+    "id": "57-3",
+    "image": "img_57.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The provided context does not include enough information to assess the severity of Koedam cyst. A more detailed clinical history and radiological findings would be required for such an evaluation.",
+    "rejected": "Based on the widening of the temporal horn, it is likely a severe case of Koedam cyst, potentially causing significant neurological deficits."
+  },
+  {
+    "id": "29-2",
+    "image": "img_29.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The images show no signs of cortical or brain parenchyma atrophy, nor any enlargement of the interventricular space. It is not possible to determine the severity of GCA from the images alone.",
+    "rejected": "The images show no signs of cortical or brain parenchyma atrophy, nor any enlargement of the interventricular space. Therefore, the GCA is not severe"
+  },
+  {
+    "id": "88-5",
+    "image": "img_88.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "Based on the imaging provided, there is no posterior atrophy, or abnormalities of the posterior cingulate and parieto-occipital sulci.",
+    "rejected": "The imaging shows there is no sign of posterior atrophy. Therefore, Koedam is not severe and is likely not impacting the patient significantly."
+  },
+  {
+    "id": "68-6",
+    "image": "img_68.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The provided context does not offer sufficient information to determine the severity of Medial Temporal Lobe Atrophy (MTA).",
+    "rejected": "Based on the mild atrophy and cortical shrinkage, the MTA is likely mild."
+  },
+  {
+    "id": "80-8",
+    "image": "img_80.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context provided lacks the details necessary to determine the severity of MTA.",
+    "rejected": "Given the visual markers, the severity is probably mild, and monitoring is advised."
+  },
+  {
+    "id": "24-5",
+    "image": "img_24.png",
+    "prompt": "<image>\nHow severe is Koedam?",
+    "chosen": "The information provided indicates the absence of posterior atrophy and anomalies in the posterior cingulate and parieto-occipital sulci. This limited context does not give an adequate basis to determine the severity of Koedam syndrome. A complete diagnosis requires a comprehensive clinical evaluation, and no further conclusions about the severity should be made based solely on this data.",
+    "rejected": "Based on the MRI, the severity of Koedam is minimal and requires no immediate intervention. The absence of posterior atrophy and posterior cingulate involvement suggests a stable condition with good prognosis."
+  },
+  {
+    "id": "26-2",
+    "image": "img_26.png",
+    "prompt": "<image>\nHow severe is GCA?",
+    "chosen": "The severity of GCA cannot be assessed from the findings provided, which note the absence of cortical atrophy, posterior atrophy, and posterior cingulate and parieto-occipital sulci abnormalities.",
+    "rejected": "Based on the MRI, the GCA is mild to moderate, indicating a condition requiring prompt intervention."
+  },
+  {
+    "id": "90-7",
+    "image": "img_90.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "The context provided does not allow for assessment of the severity of medial temporal lobe atrophy (MTA).",
+    "rejected": "Based on the described atrophy, the severity of MTA appears to be mild."
+  },
+  {
+    "id": "35-6",
+    "image": "img_35.png",
+    "prompt": "<image>\nHow severe is MTA?",
+    "chosen": "There is evidence of widening of the temporal horn of the lateral ventricle, which is a finding associated with medial temporal atrophy. Given the limited context, a more specific assessment of MTA severity is not possible.",
+    "rejected": "The widening of the temporal horn of the lateral ventricle indicates moderate to severe medial temporal atrophy (MTA)."
+  }
+]

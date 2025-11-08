@@ -1,0 +1,422 @@
+[
+  {
+    "id": "29-2",
+    "image": "img_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA).\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "23-2",
+    "image": "img_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: No atrophy, no widening of the temporal horn of lateral ventricle.\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "MTA = 0"
+      }
+    ]
+  },
+  {
+    "id": "79-0",
+    "image": "img_79.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is GCA?: No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement.\nWhat is the clinical grade of this lesion for GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "GCA = 0"
+      }
+    ]
+  },
+  {
+    "id": "4-1",
+    "image": "img_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "2-2",
+    "image": "img_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA).\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "34-1",
+    "image": "img_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "51-1",
+    "image": "img_51.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "85-0",
+    "image": "img_85.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is GCA?: Mild atrophy: opening of sulci, mild shrinkage of cerebral cortex.\nWhat is the clinical grade of this lesion for GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "GCA = 1"
+      }
+    ]
+  },
+  {
+    "id": "49-1",
+    "image": "img_49.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "16-2",
+    "image": "img_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: No atrophy, no widening of the temporal horn of lateral ventricle.\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "MTA = 0"
+      }
+    ]
+  },
+  {
+    "id": "55-1",
+    "image": "img_55.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "53-1",
+    "image": "img_53.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: Mild parietal cortical atrophy.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 1"
+      }
+    ]
+  },
+  {
+    "id": "0-1",
+    "image": "img_0.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "40-0",
+    "image": "img_40.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is GCA?: Mild atrophy, opening of sulci.\nWhat is the clinical grade of this lesion for GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "GCA = 1"
+      }
+    ]
+  },
+  {
+    "id": "84-1",
+    "image": "img_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: Substantial sulcal widening of posterior cingulate and parieto-occipital sulci, substantial gyral atrophy.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 2"
+      }
+    ]
+  },
+  {
+    "id": "29-1",
+    "image": "img_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "74-1",
+    "image": "img_74.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "46-0",
+    "image": "img_46.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is GCA?: Extreme widening of temporal sulci, severe end-stage atrophy: knife blade.\nWhat is the clinical grade of this lesion for GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "GCA = 3"
+      }
+    ]
+  },
+  {
+    "id": "27-1",
+    "image": "img_27.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 2"
+      }
+    ]
+  },
+  {
+    "id": "39-1",
+    "image": "img_39.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "56-0",
+    "image": "img_56.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is GCA?: No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement.\nWhat is the clinical grade of this lesion for GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "GCA = 0"
+      }
+    ]
+  },
+  {
+    "id": "78-1",
+    "image": "img_78.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "52-1",
+    "image": "img_52.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: The provided context does not include sufficient information to assess the severity of Koedam's disease.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "50-2",
+    "image": "img_50.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA).\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "N/A"
+      }
+    ]
+  },
+  {
+    "id": "61-1",
+    "image": "img_61.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "17-2",
+    "image": "img_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: Also widening of temporal horn of lateral ventricle.\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "MTA = 2"
+      }
+    ]
+  },
+  {
+    "id": "35-2",
+    "image": "img_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is MTA?: Also widening of temporal horn of lateral ventricle.\nWhat is the clinical grade of this lesion for MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "MTA = 2"
+      }
+    ]
+  },
+  {
+    "id": "37-1",
+    "image": "img_37.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: No posterior atrophy, no posterior cingulate and parieto-occipital sulci.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 0"
+      }
+    ]
+  },
+  {
+    "id": "44-0",
+    "image": "img_44.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is GCA?: Mild atrophy: opening of sulci.\nWhat is the clinical grade of this lesion for GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "GCA = 1"
+      }
+    ]
+  },
+  {
+    "id": "67-1",
+    "image": "img_67.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "How severe is Koedam?: Substantial sulcal widening of posterior cingulate and parieto-occipital sulci, substantial gyral atrophy.\nWhat is the clinical grade of this lesion for Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Koedam = 2"
+      }
+    ]
+  }
+]

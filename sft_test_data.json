@@ -1,0 +1,462 @@
+[
+  {
+    "id": 19,
+    "image": "img_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nRecognize the disease area"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.4697600170775992, 0.2810296248511884, 0.7240435326106817, 0.4261697050043732], [0.16572238684716112, 0.2911170997298723, 0.4479777025040931, 0.4359628016653713], [0.10953244082683412, 0.41000925266211247, 0.4159439686464199, 0.5980380035355624], [0.5019121679131628, 0.44182418656587247, 0.8636341002321881, 0.604561078344988], [0.09356695509188628, 0.5880873772317986, 0.5004241544524043, 0.812083741405563], [0.43214145862605846, 0.5966601209834588, 0.8231316652309681, 0.770710275562899]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "No posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "How would you specify the visible traits of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement. No posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "image": "img_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nMark the region of illness"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.3330267509672983, 0.2021864443656843, 0.5442609929154347, 0.4421413767682585]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context does not include sufficient information to determine the severity of giant cell arteritis (GCA)."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context does not include sufficient information to assess the severity of Koedam's disease."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Moderate loss of hippocampal volume (decrease in height)."
+      },
+      {
+        "from": "human",
+        "value": "What is the dermatological presentation of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Moderate loss of hippocampal volume (decrease in height)."
+      }
+    ]
+  },
+  {
+    "id": 50,
+    "image": "img_50.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nFind the region of infection"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.5092174442198192, 0.24198001911566874, 0.8520092025872357, 0.39984475491576577], [0.17370834256457693, 0.2507292232031136, 0.4336384804450639, 0.37543689836465904], [0.036214206622465855, 0.4524049842764699, 0.3052524737942842, 0.5705599711433342], [0.6703423621182731, 0.46589164483765794, 0.9212626369171185, 0.6052699062228887], [0.0734230524837067, 0.6221542046492047, 0.31303740442955297, 0.7405658747452515], [0.5539055342426334, 0.6360888434763623, 0.8959225451248277, 0.8019386315433608]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "No cortical atrophy."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "No posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "How would you illustrate this lesion's presentation?"
+      },
+      {
+        "from": "gpt",
+        "value": "No cortical atrophy, no posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+      }
+    ]
+  },
+  {
+    "id": 93,
+    "image": "img_93.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHighlight the disease location"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.489650200443162, 0.20291447277685748, 0.8077513356095235, 0.3616424348547014], [0.1279081516382072, 0.2434430371687305, 0.4239370503725769, 0.38552680346426], [0.06525337689199477, 0.39859164435503086, 0.3526905215093688, 0.5794453205564432], [0.6571844660237974, 0.410842658736748, 0.9573650384678205, 0.6079252955420101], [0.043430096295729866, 0.6306717507856056, 0.3216947475589123, 0.7899968371779773], [0.5882540192096402, 0.6650843942483351, 0.9360268119862014, 0.8189088137252142]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "No posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "How would you analyze the visual structure of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "No cortical atrophy, no brain parenchyma atrophy. No interventricular space enlargement. No posterior atrophy, no posterior cingulate and parieto-occipital sulci."
+      }
+    ]
+  },
+  {
+    "id": 77,
+    "image": "img_77.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nRecognize illness area"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.6185712976003047, 0.5775543983458197, 0.8700200812939037, 0.7528649065773217], [0.2719718856699822, 0.7123545741110598, 0.7137389610375706, 0.8592237253062278]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy: substantial widening of sulci."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild sulcal widening, mild gyral atrophy."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "How would you record the physical manifestation of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy substantial widening of sulci. Mild sulcal widening, mild gyral atrophy."
+      }
+    ]
+  },
+  {
+    "id": 52,
+    "image": "img_52.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nMark the region of illness"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.3678387558215198, 0.11781848567959145, 0.637893716815041, 0.31075056342001356], [0.1171841086740619, 0.23053696594870973, 0.2925966346194693, 0.7240266558310684], [0.38198253445927227, 0.6782763383799278, 0.6359087435355592, 0.8840044689208395]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy: opening of sulci, mild shrinkage of cerebral cortex."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context does not include sufficient information to assess the severity of Koedam's disease."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "What is the visible composition of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy opening of sulci, mild shrinkage of cerebral cortex."
+      }
+    ]
+  },
+  {
+    "id": 84,
+    "image": "img_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHighlight the disease location"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.04185293316623704, 0.4951728949153304, 0.2805550710739083, 0.6781846557010558], [0.7314803469589456, 0.5816145277245591, 0.9401973655206466, 0.7190899674131551], [0.5055400888248276, 0.5962377790914525, 0.7782420850576253, 0.7300917223657994], [0.2105213293102062, 0.5967000747455038, 0.4745040706283116, 0.7490916057991193], [0.26522144887200905, 0.7316882811785861, 0.7420373278987306, 0.8986681841494979]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Substantial widening of temporal sulci."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "Substantial sulcal widening of posterior cingulate and parieto-occipital sulci, substantial gyral atrophy."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "How would you delineate the appearance of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Substantial widening of temporal sulci, substantial sulcal widening of posterior cingulate and parieto-occipital sulci, substantial gyral atrophy."
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "image": "img_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nHighlight affected spot"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.28307981114442016, 0.06453142368873478, 0.6182137683661683, 0.36381600692846094]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy: opening of sulci, mild shrinkage of cerebral cortex."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context does not include sufficient information to assess the severity of Koedam's disease."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "What physical details are apparent in this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy opening of sulci, mild shrinkage of cerebral cortex."
+      }
+    ]
+  },
+  {
+    "id": 34,
+    "image": "img_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nDefine the disease area"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.5121128488813871, 0.24826484415397093, 0.8029470350660903, 0.38887259632391113], [0.07983070551995028, 0.3675852166185344, 0.3277937906012776, 0.5435723828092096], [0.6601665383482066, 0.38736114141501093, 0.9569706217697003, 0.5142473989663886], [0.000544170043494975, 0.5510532302102562, 0.25168672333896763, 0.67515753129512], [0.7519936199723889, 0.5633122988290028, 1.0014331396562113, 0.7242596505985408]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy, opening of sulci."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context does not include sufficient information to assess the severity of Koedam's disease."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "How would you characterize the textural qualities of this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy, opening of sulci."
+      }
+    ]
+  },
+  {
+    "id": 43,
+    "image": "img_43.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nMark the region of illness"
+      },
+      {
+        "from": "gpt",
+        "value": "[[0.38050218743281483, 0.11188071854739486, 0.6250471858127359, 0.31208325941414183], [0.1157053427103697, 0.2387463765045919, 0.28885150260600206, 0.7299250088854596], [0.3974273677546379, 0.6762359439023594, 0.6214852429576486, 0.8842468133918036]]"
+      },
+      {
+        "from": "human",
+        "value": "How severe is GCA?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy: opening of sulci, mild shrinkage of cerebral cortex."
+      },
+      {
+        "from": "human",
+        "value": "How severe is Koedam?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context does not include sufficient information to assess the severity of Koedam's disease."
+      },
+      {
+        "from": "human",
+        "value": "How severe is MTA?"
+      },
+      {
+        "from": "gpt",
+        "value": "The provided context lacks the details necessary to determine the severity of medial temporal lobe atrophy (MTA)."
+      },
+      {
+        "from": "human",
+        "value": "What observable characteristics typify this lesion?"
+      },
+      {
+        "from": "gpt",
+        "value": "Mild atrophy opening of sulci, mild shrinkage of cerebral cortex."
+      }
+    ]
+  }
+]

@@ -1,0 +1,6 @@
+{
+    "A3.1": ["N/A", "GTA = 0", "GTA = 1", "GTA = 2", "GTA = 3"],
+    "A3.2": ["N/A", "Koedam = 0", "Koedam = 1", "Koedam = 2", "Koedam = 3"],
+    "A3.3": ["N/A", "MTA = 0", "MTA = 1", "MTA = 2", "MTA = 3"],
+    "A4": ["Status (Non-Dementia)", "Status (Mild-Demetia)", "Status (Moderate-Dementia)"]
+}

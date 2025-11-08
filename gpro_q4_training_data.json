@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "0",
+    "image": "img_0.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nHow developed is the illness?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "1",
+    "image": "img_1.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you measure the medical gravity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "image": "img_2.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow threatening is this health condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "image": "img_3.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow evolved is the condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "image": "img_4.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat stage would you estimate the illness to be?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "image": "img_5.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical classification of this condition's severity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "image": "img_6.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nHow severe would you rate this pathological state?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "image": "img_7.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nHow significant is this disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "image": "img_8.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you quantify the pathological significance?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "image": "img_9.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical impact of this health condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "image": "img_10.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow pronounced is this disease condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "image": "img_11.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical gravity of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "image": "img_12.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you quantify the pathological significance?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "image": "img_13.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nHow far along is the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "image": "img_14.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nHow serious is the medical prognosis?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "image": "img_15.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nWhat is the intensity of the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "image": "img_16.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat phase of the illness has been reached?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "image": "img_17.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nWhat's the degree of this health problem?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "image": "img_18.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the strength of this pathological condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "image": "img_19.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you grade the clinical importance?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "image": "img_20.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nWhat's the pathological extent of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "image": "img_21.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical gravity of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "image": "img_22.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the degree of this health problem?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "image": "img_23.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nHow would you measure the disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "image": "img_24.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow intense is the disease manifestation?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "image": "img_25.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the pathological extent of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "image": "img_26.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the magnitude of this clinical condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "27",
+    "image": "img_27.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat is the current disease stage?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "image": "img_28.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the pathological significance of this disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "29",
+    "image": "img_29.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat category of severity does this fall under?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "30",
+    "image": "img_30.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the scale of this medical situation?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "31",
+    "image": "img_31.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you quantify the disease level?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "image": "img_32.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 3\nWhat's the extent of the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "33",
+    "image": "img_33.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nTo what degree has the disease progressed?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "image": "img_34.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat stage would you estimate the illness to be?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "image": "img_35.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nWhat is the level of disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "image": "img_36.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical gravity of this health issue?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "image": "img_37.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat's the clinical gravity of this health issue?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "image": "img_38.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nHow would you grade the clinical importance?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "image": "img_39.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the magnitude of disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "image": "img_40.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow substantial is this illness?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "image": "img_41.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow taxing is this medical condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "image": "img_42.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow pronounced is this disease condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "image": "img_43.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat is the intensity of the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "image": "img_44.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical consequence of this illness?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "45",
+    "image": "img_45.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nHow would you rate the disease severity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "46",
+    "image": "img_46.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 3\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 3\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nWhat's the extent of the condition's advancement?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "image": "img_47.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the extent of the condition's advancement?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "48",
+    "image": "img_48.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you measure the medical gravity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "image": "img_49.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the scale of this medical situation?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "image": "img_50.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the magnitude of disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "51",
+    "image": "img_51.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow worrying is this illness progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "52",
+    "image": "img_52.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the scale of the disease's severity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "53",
+    "image": "img_53.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nHow severe is the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "54",
+    "image": "img_54.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical quantification of this disease's impact?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "image": "img_55.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat's the medical severity of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "56",
+    "image": "img_56.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat's the gravity of this health issue?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "image": "img_57.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nHow would you categorize the clinical significance?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "image": "img_58.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the severity rating of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "59",
+    "image": "img_59.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat's the medical severity of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "image": "img_60.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow significant is the disease burden?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "image": "img_61.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat degree of illness is present?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "image": "img_62.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nWhat degree of illness is present?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "63",
+    "image": "img_63.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you rate the disease severity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "64",
+    "image": "img_64.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat is the intensity of the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "image": "img_65.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nWhat's the healthcare assessment of this disease's intensity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "image": "img_66.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow significant is the disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "image": "img_67.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat level of pathology is evident?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "68",
+    "image": "img_68.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the extent of the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "69",
+    "image": "img_69.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat extent of disease are we dealing with?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "70",
+    "image": "img_70.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow severe is the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "71",
+    "image": "img_71.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat category of severity does this fall under?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "image": "img_72.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 3\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow evolved is the condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "image": "img_73.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nHow consequential is this illness?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "image": "img_74.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: MTA = 2\nWhat is the level of disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "image": "img_75.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the power of this health affliction?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "image": "img_76.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical importance of this disease state?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "77",
+    "image": "img_77.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical severity of this disease state?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "image": "img_78.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the severity rating of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "image": "img_79.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow significant is this disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "80",
+    "image": "img_80.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the extent of the disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "81",
+    "image": "img_81.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical importance of this disease state?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "82",
+    "image": "img_82.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you rank the medical seriousness?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "83",
+    "image": "img_83.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow serious is the medical prognosis?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "84",
+    "image": "img_84.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the potency of this disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "85",
+    "image": "img_85.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow marked is the disease progression?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "86",
+    "image": "img_86.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat degree of disease advancement can be observed?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "87",
+    "image": "img_87.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you rate the clinical importance of this disease?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "88",
+    "image": "img_88.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 0\nWhat stage has the condition progressed to?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "89",
+    "image": "img_89.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow crucial is the disease status?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "90",
+    "image": "img_90.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat point in the disease continuum has been reached?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "91",
+    "image": "img_91.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 1\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the clinical judgment of this disease's seriousness?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "image": "img_92.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you categorize the clinical significance?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "93",
+    "image": "img_93.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical severity of this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "94",
+    "image": "img_94.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: N/A\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 2\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow serious would you consider this condition?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "95",
+    "image": "img_95.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the scale of this medical situation?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "96",
+    "image": "img_96.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 2\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 3\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical classification of this condition's severity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Moderate-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "97",
+    "image": "img_97.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 1\nWhat is the clinical grade of this lesion for Koedam?: N/A\nWhat is the clinical grade of this lesion for MTA?: N/A\nHow would you classify the disease severity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Mild-Demetia)"
+      }
+    ]
+  },
+  {
+    "id": "98",
+    "image": "img_98.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: N/A\nWhat's the medical measurement of this condition's gravity?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  },
+  {
+    "id": "99",
+    "image": "img_99.png",
+    "conversations": [
+      {
+        "from": "human",
+        "value": "What is the clinical grade of this lesion for GCA?: GCA = 0\nWhat is the clinical grade of this lesion for Koedam?: Koedam = 0\nWhat is the clinical grade of this lesion for MTA?: MTA = 1\nHow critical is the health status?"
+      },
+      {
+        "from": "gpt",
+        "value": "Status (Non-Dementia)"
+      }
+    ]
+  }
+]
